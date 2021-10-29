@@ -23,7 +23,8 @@ Static Files Dumper | JS, JSON, CSS, MAP | Passive
 - SubDomains
 - Cloud URLs
 - Inline B64 JS Source Mapper
-Starting from JS Miner v1.13, it is possible to disable these scans. They can still be launched on-demand (from the context menu).
+
+**Note:** Starting from JS Miner v1.13, it is possible to disable these scans. They can still be launched on-demand (from the context menu).
 
 ## Tips / Notes
 - This extensions does not do JS/JSON files crawling, so it is recommended to either navigate the target website or to run Burp Suite's crawler in order to fetch all static files from your target website. (The extension can then grab a copy of those static files from the site map history or scan them automatically - with the default Burp's passive scan)
